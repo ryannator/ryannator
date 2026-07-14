@@ -1,12 +1,9 @@
-- 👋 Hi, I’m @ryannator
-- 👀 I’m interested in Software Engineering and Cybersecurity
-- 🌱 I’m currently learning AWS and Microsoft Azure 
-- 💞️ I’m looking to collaborate on projects and internship opportunities
-- 📫 How to reach me t.me/rryanimal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="light.svg">
+  <img alt="Ryan's terminal profile with an ASCII chess illustration" src="dark.svg" width="100%">
+</picture>
 
-<!---
-ryannator/ryannator is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=ryannator)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://git.io/streak-stats"><img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=ryannator&amp;theme=transparent&amp;hide_border=true"></a>
+</p>
